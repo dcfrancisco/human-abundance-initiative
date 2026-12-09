@@ -1,0 +1,34 @@
+name: Research Proposal
+description: Propose a research question, track, or synthesis project.
+title: "[Research Proposal] "
+labels:
+  - research
+body:
+  - type: textarea
+    id: question
+    attributes:
+      label: Research question
+      description: What is the central question?
+    validations:
+      required: true
+  - type: textarea
+    id: mission
+    attributes:
+      label: Mission alignment
+      description: Explain alignment with mission and principles.
+    validations:
+      required: true
+  - type: textarea
+    id: method
+    attributes:
+      label: Proposed method
+      description: Data, approach, and expected outputs.
+    validations:
+      required: true
+  - type: textarea
+    id: ethics
+    attributes:
+      label: Ethical and safety considerations
+      description: Risks, safeguards, and consent/privacy implications.
+    validations:
+      required: true
