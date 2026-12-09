@@ -1,0 +1,20 @@
+name: Community Feedback
+description: Submit feedback on documents, process clarity, or accessibility.
+title: "[Feedback] "
+labels:
+  - feedback
+body:
+  - type: textarea
+    id: feedback
+    attributes:
+      label: Feedback
+      description: Share your feedback in plain language.
+    validations:
+      required: true
+  - type: textarea
+    id: improvement
+    attributes:
+      label: Suggested improvement
+      description: What specific change would make this better?
+    validations:
+      required: true
